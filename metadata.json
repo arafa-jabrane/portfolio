@@ -1,0 +1,7 @@
+{
+  "name": "DevPortfolio",
+  "description": "A premium, high-end portfolio for a Full-Stack Developer student featuring AI integration and modern UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
